@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Flickr Image Downloader",
     "description": "Download highest quality picture from flickr.",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "icons": {
         "16": "icon.png",
         "48": "icon.png",
@@ -16,12 +16,12 @@
         "service_worker": "background.js",
         "type": "module"
     },
-    "permissions": ["activeTab", "tabs"],
+    "permissions": ["activeTab", "tabs", "downloads"],
     "host_permissions": ["https://www.flickr.com/*"],
     "content_scripts": [
         {
             "matches": ["https://www.flickr.com/*"],
-            "js": ["jquery-3.6.0.min.js", "execute.js"]
+            "js": ["execute.js"]
         }
     ]
 }
